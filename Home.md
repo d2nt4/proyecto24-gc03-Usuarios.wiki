@@ -15,14 +15,10 @@ Durante el desarrollo y la integración continua, se utiliza **SonarCloud** para
 **Descripción General:**  
 Errores que pueden afectar gravemente la funcionalidad de la aplicación o causar fallos en tiempo de ejecución.  
 
-### 🔍 Error 1: Null Pointer Exception en [Nombre de la Clase/Archivo]  
-- **Fecha de Detección:** 2024-12-22  
-- **Descripción:** Se lanza una excepción `NullPointerException` cuando la variable `user` es `null` en el método `getUserDetails()`.  
-- **Causa:** Falta de validación previa al acceso de un objeto.  
+### 🔍 Error 1: Define a constant instead of duplicating this literal "Usuario no encontrado con el correo: " 3 times en src/main/java/org/openapitools/service/CustomUserDetailsService.java 
+- **Descripción:** Problema de duplicidad de código en los mensajes de error.  
+- **Causa:** String literals duplicados. 
 - **Solución Implementada:**  
 ```java
-if(user != null) {
-    return user.getDetails();
-} else {
-    throw new UserNotFoundException("El usuario no existe.");
-}
+
+```
