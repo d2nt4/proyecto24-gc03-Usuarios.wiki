@@ -15,9 +15,10 @@ Durante el desarrollo y la integración continua, se utiliza **SonarCloud** para
 **Descripción General:**  
 Errores que pueden afectar gravemente la funcionalidad de la aplicación o causar fallos en tiempo de ejecución.  
 
-### 🔍 Error 1: Define a constant instead of duplicating this literal "Usuario no encontrado con el correo: " 3 times en src/main/java/org/openapitools/service/CustomUserDetailsService.java 
+### 🔍 Error 1: Define a constant instead of duplicating this literal "Usuario no encontrado con el correo: " 3 times en src/main/java/org/openapitools/service/CustomUserDetailsService.java
+- **Tipo:** Mantenibilidad.
 - **Descripción:** Problema de duplicidad de código en los mensajes de error.  
-- **Causa:** String literals duplicados. 
+- **Causa:** String literals duplicados.
 - **Solución Implementada:**  
 ```java
 
